@@ -73,6 +73,40 @@
         </section>
     </main>
 
+    <section id="pagamento" class="formulario escondido">
+
+    <h2>Pagamento via PIX</h2>
+
+    <p>Seu número: <strong id="pixNumero"></strong></p>
+
+    <p>Valor: <strong id="pixValor">R$ 0,00</strong></p>
+
+    <div class="qrcode">
+        <span>QR CODE</span>
+        <p>QR Code demonstrativo</p>
+    </div>
+
+    <label>Código PIX copia e cola</label>
+
+    <input
+        type="text"
+        id="codigoPix"
+        value="DEMONSTRACAO-SEM-PAGAMENTO"
+        readonly
+    >
+
+    <button onclick="copiarPix()">Copiar código PIX</button>
+
+    <p class="aviso">
+        Esta é uma demonstração. Nenhum pagamento será realizado.
+    </p>
+
+    <button class="cancelar" onclick="fecharPagamento()">
+        Fechar
+    </button>
+
+</section>
+    
     <footer>
         <p>Rifa de Formatura 2027</p>
         <small>Projeto demonstrativo</small>
