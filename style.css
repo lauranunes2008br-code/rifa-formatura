@@ -186,3 +186,30 @@ footer {
         padding: 12px;
     }
 }
+.qrcode {
+    width: 190px;
+    height: 190px;
+    margin: 25px auto;
+    background: #fce5ed;
+    border: 2px dashed #d77d9f;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    color: #a34f71;
+    text-align: center;
+}
+
+.aviso {
+    background: #fff0f4;
+    color: #a34f71;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+}
