@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifa de Formatura 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Rifa de Formatura 2027</h1>
+        <p>Faça parte da nossa conquista!</p>
+    </header>
+
+    <main>
+        <section class="principal">
+            <div class="foto">
+                <span>🎓</span>
+            </div>
+
+            <h2>Rifa de Formatura 2027</h2>
+            <p>Participe da nossa campanha de formatura!</p>
+
+            <div class="informacoes">
+                <div>
+                    <strong>400</strong>
+                    <span>Números</span>
+                </div>
+
+                <div>
+                    <strong id="disponiveis">400</strong>
+                    <span>Disponíveis</span>
+                </div>
+
+                <div>
+                    <strong>2027</strong>
+                    <span>Ano do sorteio</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="numeros">
+            <h2>Escolha seu número</h2>
+            <p>Toque em um número disponível.</p>
+
+            <div class="legenda">
+                <span>🟢 Disponível</span>
+                <span>🩷 Reservado</span>
+            </div>
+
+            <div id="grade" class="grade"></div>
+        </section>
+
+        <section id="formulario" class="formulario escondido">
+            <h2>Seu número escolhido</h2>
+
+            <p>Número: <strong id="numeroEscolhido"></strong></p>
+
+            <label>Nome completo</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label>Telefone</label>
+            <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+
+            <button onclick="reservarNumero()">
+                Simular reserva
+            </button>
+
+            <button class="cancelar" onclick="fecharFormulario()">
+                Cancelar
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Rifa de Formatura 2027</p>
+        <small>Projeto demonstrativo</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
